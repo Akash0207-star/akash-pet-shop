@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Akash Pet Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Login Section -->
+<div class="login-container" id="loginSection">
+    <h1>Akash Pet Shop</h1>
+    <h3>Luxury Pet Store Login</h3>
+
+    <input type="text" id="username" placeholder="Username">
+    <input type="password" id="password" placeholder="Password">
+    <button onclick="login()">Login</button>
+    <p id="error"></p>
+</div>
+
+<!-- Pet Section -->
+<div class="pet-container" id="petSection">
+    <h1>Akash Pet Shop</h1>
+    <h2>Select Your Premium Pets</h2>
+
+    <div class="pets">
+
+        <!-- Fish -->
+        <div class="pet-card">
+            <img src="https://images.unsplash.com/photo-1514517220017-8ce97a34a7b3">
+            <h3>Golden Fish</h3>
+            <p>$50</p>
+            <input type="checkbox" value="50" data-name="Golden Fish">
+        </div>
+
+        <!-- Parrot -->
+        <div class="pet-card">
+            <img src="https://images.unsplash.com/photo-1552728089-57bdde30beb3">
+            <h3>Royal Parrot</h3>
+            <p>$300</p>
+            <input type="checkbox" value="300" data-name="Royal Parrot">
+        </div>
+
+        <!-- Pigeon -->
+        <div class="pet-card">
+            <img src="https://images.unsplash.com/photo-1501706362039-c6e80948bb07">
+            <h3>Premium Pigeon</h3>
+            <p>$120</p>
+            <input type="checkbox" value="120" data-name="Premium Pigeon">
+        </div>
+
+        <!-- Rabbit -->
+        <div class="pet-card">
+            <img src="https://images.unsplash.com/photo-1585110396000-c9ffd4e4b308">
+            <h3>White Rabbit</h3>
+            <p>$200</p>
+            <input type="checkbox" value="200" data-name="White Rabbit">
+        </div>
+
+        <!-- Dog -->
+        <div class="pet-card">
+            <img src="https://images.unsplash.com/photo-1517849845537-4d257902454a">
+            <h3>Luxury Dog</h3>
+            <p>$800</p>
+            <input type="checkbox" value="800" data-name="Luxury Dog">
+        </div>
+
+        <!-- Cat -->
+        <div class="pet-card">
+            <img src="https://images.unsplash.com/photo-1518791841217-8f162f1e1131">
+            <h3>Royal Cat</h3>
+            <p>$600</p>
+            <input type="checkbox" value="600" data-name="Royal Cat">
+        </div>
+
+        <!-- Hamster -->
+        <div class="pet-card">
+            <img src="https://images.unsplash.com/photo-1548767797-d8c844163c4c">
+            <h3>Hamster</h3>
+            <p>$40</p>
+            <input type="checkbox" value="40" data-name="Hamster">
+        </div>
+
+        <!-- Turtle -->
+        <div class="pet-card">
+            <img src="https://images.unsplash.com/photo-1552410260-0fd9b577afa6">
+            <h3>Exotic Turtle</h3>
+            <p>$150</p>
+            <input type="checkbox" value="150" data-name="Exotic Turtle">
+        </div>
+
+    </div>
+
+    <br>
+    <button onclick="generateBill()">Generate Bill</button>
+    <button onclick="logout()">Logout</button>
+
+    <div class="bill-section" id="billSection"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
